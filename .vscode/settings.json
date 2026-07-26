@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^python -c \"import PyPDF2; pdf = open\\(r'C:\\\\Users\\\\vn571eu\\\\Downloads\\\\Shivani_Kushwah_Resume_BLR\\.pdf', 'rb'\\); reader = PyPDF2\\.PdfReader\\(pdf\\); text = ''\\.join\\(\\[page\\.extract_text\\(\\) for page in reader\\.pages\\]\\); print\\(text\\)\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
