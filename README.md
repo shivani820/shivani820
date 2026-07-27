@@ -17,7 +17,7 @@ A modern, responsive portfolio website showcasing my experience as a DevOps SRE 
 
 ## 🌐 Live Demo
 
-Visit the live site at: **https://shivani820.github.io/portfolio**
+Visit the live site at: **https://shivani820.github.io/shivani820/**
 
 ## 🚀 Deploying to GitHub Pages
 
@@ -27,7 +27,7 @@ Follow these steps to deploy your portfolio to GitHub Pages:
 
 1. Go to [GitHub](https://github.com) and sign in
 2. Click the "+" icon in the top right and select "New repository"
-3. Name your repository `portfolio` (or any name you prefer)
+3. Name your repository `username` (or any name you prefer)
 4. Make sure it's set to **Public**
 5. Click "Create repository"
 
@@ -66,7 +66,7 @@ git push -u origin main
 
 After a few minutes, your portfolio will be available at:
 ```
-https://shivani820.github.io/portfolio
+https://shivani820.github.io/shivani820/
 ```
 
 ## 📝 Customization
@@ -89,7 +89,7 @@ To customize this portfolio for your own use:
 ## 📦 File Structure
 
 ```
-portfolio/
+username/
 ├── index.html          # Main HTML file
 ├── style.css           # CSS styles
 ├── script.js           # JavaScript for interactivity
